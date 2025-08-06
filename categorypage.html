@@ -1,0 +1,509 @@
+<body>
+    <style>
+        .containerrrrr {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            background: rgb(244, 246, 251);
+        }
+
+        .containerrrrr11 {
+            display: flex;
+
+        }
+
+        .sub-containerrrrr img {
+            width: 100%;
+            height: 150px;
+        }
+
+        .btn-cart-quantity {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 5px 0px 0px 0px;
+        }
+
+        .sub-containerrrrr {
+            padding: 10px 5px;
+            background: antiquewhite;
+            margin: 8px 0px;
+            font-weight: bold;
+            border-radius: 10px;
+            height: 280px;
+            transition: transform 0.3s ease;
+            /* width: 18%; */
+        }
+        
+        .sub-containerrrrr:hover {
+            transform: translateY(-5px);
+        }
+
+
+        .btn-cart button {
+            padding: 10px 5px;
+            background: orange;
+            color: white;
+            border-radius: 20px;
+            border: none;
+        }
+
+        .sub-containerrrrr span {
+            margin: 5px 0px;
+            font-weight: bold;
+        }
+
+        .buttonsadd {
+            display: none;
+            cursor: pointer;
+            font-size: 22px;
+            gap: 5px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .buttonsadd .plus {
+            background-color: orange;
+            color: white;
+            border-radius: 16px;
+            width: 30px;
+            user-select: none;
+            text-align: center;
+        }
+
+        .buttonsadd .minus {
+            background-color: orange;
+            color: white;
+            border-radius: 16px;
+            width: 30px;
+            text-align: center;
+            user-select: none;
+
+        }
+
+        @media(max-width:500px) {
+         
+
+        }
+
+        .sort-heading {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .label-sort {
+            font-size: 18px;
+            font-weight: bold;
+            padding: 10px 0px;
+        }
+
+        .label-sort option {
+            font-weight: bold;
+            font-size: 16px;
+            text-align: center;
+
+        }
+
+        .label-sort select {
+            font-weight: bold;
+            font-size: 16px;
+            text-align: center;
+            padding: 5px;
+            border-radius: 10px;
+        }
+    </style>
+
+    <div class="sort-heading">
+        <div>
+            <h2>Rolling Paper and Tobacco</h2>
+        </div>
+        <div class="label-sort">
+        <label for="">Sort By : </label>
+            <select id="sort-select">
+             
+                <option value="price-asc"> Price: Low to High</option>
+
+                <option value="az"> Alphabetical: A-Z</option>
+                        <option value="za"> Alphabetical: Z-a</option>
+            </select>
+        </div>
+   
+    </div>
+    <div class="containerrrrr">
+
+        <div class="sub-containerrrrr" data-price="420" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹420</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="320" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹320</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="10" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹10</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="20" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹20</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="sub-containerrrrr" data-price="25" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹25</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="35" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹35</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="60" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹60</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="70" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹70</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="80" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹80</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="90" data-name="chips">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>chips</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹90</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="100" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹100</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="45" data-name="Biscuit">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>Biscuit</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹45</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="55" data-name="chips">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>chips</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹55</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="85" data-name="chips">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>chips</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹85</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="95" data-name="chips">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>chips</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹95</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="100" data-name="chips">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>chips</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹100</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="105" data-name="chips">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>chips</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹105</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sub-containerrrrr" data-price="115" data-name="chips">
+            <img src="http://localhost/ecomm/wp-content/uploads/2025/04/gooday-biscuit.jpg" alt="">
+            <h4>chips</h4>
+            <span>50 ml</span>
+            <div class="btn-cart-quantity">
+                <div class="amnt">₹125</div>
+                <div class="btn-cart"><button class="btn-cart-btn">add to cart</button></div>
+                <div class="buttonsadd">
+                    <div class="plus">+</div>
+                    <div class="span-quan">0</div>
+                    <div class="minus">-</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <script>
+
+
+    const sortselect = document.getElementById('sort-select');
+        const container = document.querySelector(".containerrrrr")
+
+
+
+        sortselect.addEventListener('change', () => {
+          
+            const cards = Array.from(container.querySelectorAll(".sub-containerrrrr"))
+        
+            let sortedCards;
+            if (sortselect.value === 'price-asc') {
+       
+                sortedCards = cards.sort((a, b) => {
+                    
+                    return parseFloat(a.dataset.price) - parseFloat(b.dataset.price);
+                  
+                })
+            } else if (sortselect.value === 'az') {
+                
+                sortedCards = cards.sort((a, b) => {
+                    return a.dataset.name.localeCompare(b.dataset.name);
+                });
+
+            }
+            else {
+                return;
+            }
+
+            container.innerHTML = '';
+            sortedCards.forEach(card => container.appendChild(card));
+        })
+  
+
+        document.querySelectorAll(".btn-cart-quantity").forEach((item) => {
+
+            let bottomsplusmis = item.querySelector(".buttonsadd")
+            let spanquan = item.querySelector(".span-quan");
+
+
+
+            let addtocart = item.querySelector(".btn-cart-btn")
+
+            let plus = item.querySelector(".plus");
+
+            let minus = item.querySelector(".minus");
+
+            var quantity = item.querySelector(".span-quan");
+
+
+            bottomsplusmis.style.display = "none";
+            spanquan.innerText = "0";
+
+
+
+
+            addtocart.addEventListener('click', (e) => {
+                e.preventDefault();
+                spanquan.innerText = "1";
+                addtocart.style.display = "none";
+                bottomsplusmis.style.display = "flex"
+
+            });
+
+            plus.addEventListener('click', (e) => {
+                e.preventDefault();
+                let qty = parseInt(spanquan.innerText);
+                qty++;
+                spanquan.innerText = qty;
+            })
+
+            minus.addEventListener('click', (e) => {
+                e.preventDefault();
+                let qty = parseInt(spanquan.innerText);
+                if (qty > 1) {
+                    qty--;
+                    spanquan.innerText = qty;
+                }
+                else {
+                    spanquan.innerText = "0"
+                    addtocart.style.display = "flex";
+                    bottomsplusmis.style.display = "none"
+
+                }
+
+            })
+
+
+
+        });
+
+
+
+
+
+    </script>
+
+</body>
